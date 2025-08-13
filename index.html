@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela Inicial</title>
+  <link rel="shortcut icon" href="Casual North.png">
+  <link rel="stylesheet" href="estilo_pagina_inicial.css">
+</head>
+<body>
+
+  <header class="retangulo_opcoes">
+    <img src="logo.png" class="logo_cn" alt="Logo da Casual North">
+
+    <nav class="menu">
+      <p class="menu-item"><a href="essenciais.html">ESSENCIAIS</a></p>
+      <p class="menu-item"><a href="roupas_atualizado.html">ROUPAS</a></p>
+      <p class="menu-item"><a href="calçados.html">CALÇADOS</a></p>
+      <p class="menu-item"><a href="acessorios.html">ACESSÓRIOS</a></p>
+    </nav>
+
+    <div class="lupa-container">
+      <img src="lupa.png" class="lupa" alt="Ícone de busca" id="icone-lupa">
+      <input type="text" id="campo-busca" placeholder="Pesquisar...">
+    </div>
+
+    <div class="sacola_compras">
+     <a href="carrinho.html">
+      <img src="shop.png" class="shop" alt="Ícone de compras">
+     </a> 
+    </div>
+  </header>
+
+  <main>
+    <img src="CN_homem_pagina_inicial.png" class="imagem_ajustada_1" alt="Foto de modelo masculino vestindo Casual North">
+  </main>
+
+  <script>
+  const lupa = document.getElementById('icone-lupa');
+  const campo = document.getElementById('campo-busca');
+
+  lupa.addEventListener('click', () => {
+    if (campo.style.width === '150px') {
+      campo.style.width = '0';
+      campo.style.opacity = '0';
+    } else {
+      campo.style.width = '150px';
+      campo.style.opacity = '1';
+      campo.focus();
+    }
+  });
+</script>
+</body>
+</html>

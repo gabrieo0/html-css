@@ -1,0 +1,236 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7rem;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 200px;
+  
+}
+
+.retangulo_opcoes {
+  width: 100%;
+  background: linear-gradient(to right, #BEBEBE, #585858);
+  padding: 0rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  
+}
+
+.logo_cn {
+  width: 10rem;
+}
+
+.price{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-item {
+  font-size: 25px;
+  color: #000;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.menu-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.menu-item a:hover {
+  color: white;
+}
+
+.menu-item:hover {
+  color: #fff;
+}
+
+.lupa, .shop {
+  width: 2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.shop:hover {
+  transform: scale(1.2);
+}
+
+.shop{
+  position:relative;
+  bottom: 3px;
+}
+
+.lupa:hover{
+  transform: scale(1.2);
+}
+
+
+.shop:hover {
+  transform: scale(1.2);
+}
+
+
+
+.lupa-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.lupa-container img.lupa {
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  position: relative;
+  right: 20px;
+  bottom:2.5px;
+}
+
+
+
+#campo-busca {
+  width: 0;
+  opacity: 0;
+  padding: 5px;
+  margin-left: -15px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  transition: width 0.4s ease, opacity 0.4s ease;
+}
+
+
+    body {
+      
+      margin: 0;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+   
+     
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #000;
+      
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .main-container {
+      display: flex;
+      padding: 50px;
+      justify-content: center;
+      gap: 60px;
+    }
+    .product-images img {
+      width: 350px;
+      border-radius: 20px;
+      }
+    
+   .product-images img {
+     width: 350px;
+     border-radius: 20px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+  .product-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+   }
+
+
+
+    .details h2 {
+      font-size: 18px;
+      text-align: center;
+      font-weight: normal;
+    }
+    .price {
+      font-size: 22px;
+      margin: 20px 0;
+    }
+    .sizes {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sizes button {
+      width: 40px;
+      height: 40px;
+      border: 1px solid #ccc;
+      background-color: white;
+      cursor: pointer;
+    }
+    .sizes button:hover {
+      background-color: #f0f0f0;
+    }
+    .buy-button {
+      margin-top: 30px;
+      width: 100%;
+      padding: 10px;
+      background-color: #e2e2e2;
+      border: 1px solid #000;
+      cursor: pointer;
+    }
+    .buy-button:hover {
+      background-color: #ccc;
+    }
+    .icons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+    .icons img {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+   
+
+  nav a:hover {
+  color: #fff;
+  
+}
+
+.sizes button:hover {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+  transform: scale(1.1);
+}
+
+.logo-hover {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+.logo-hover:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.3));
+}
+
+
+
+

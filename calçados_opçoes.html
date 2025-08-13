@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandália Slide Fivela</title>
+  <link rel="shortcut icon" href="logo.png" >
+  <link rel="stylesheet" href="calçados_opçoes_estilo.css">
+  
+</head>
+
+<body>
+   <header class="retangulo_opcoes">
+    <a href="index.html">
+      <img src="logo.png" class="logo_cn" alt="Logo da Casual North">
+    </a>  
+    <nav class="menu">
+      <p class="menu-item"><a href="essenciais.html">ESSENCIAIS</a></p>
+      <p class="menu-item"><a href="roupas_atualizado.html">ROUPAS</a></p>
+      <p class="menu-item"><a href="calçados.html">CALÇADOS</a></p>
+      <p class="menu-item"><a href="acessorios.html">ACESSÓRIOS</a></p>
+    </nav>
+    
+    <div class="lupa-container">
+      <img src="lupa.png" class="lupa" alt="Ícone de busca" id="icone-lupa">
+      <input type="text" id="campo-busca" placeholder="Pesquisar...">
+    </div>
+
+     <div class="sacola_compras">
+      <a href="carrinho.html">
+      <img src="shop.png" class="shop" alt="Ícone de compras">
+      </a>
+     </div>
+  </header>
+
+  <br><br>
+  <br><br>
+  <br><br>
+  <main class="main-container">
+    <div class="product-images">
+      <img src="sandalia_lateral.png" alt="Sandália lateral">
+      <img src="sandalia.png" alt="Sandália">
+    </div>
+    <div class="details">
+      <h2><strong>SANDÁLIA SLIDE FIVELA</strong> <br> <strong>OLIVA MASCULINO - NORTH</strong></h2>
+      <div class="price">R$ 89,99</div>
+      <div>Escolha um tamanho:</div>
+      <div class="sizes">
+        <button>38</button>
+        <button>39</button>
+        <button>40</button>
+        <button>41</button>
+        <button>42</button>
+        <button>43</button>
+      </div>
+      <button class="buy-button">COMPRAR</button>
+    </div>
+  </main>
+
+  <script>
+  const lupa = document.getElementById('icone-lupa');
+  const campo = document.getElementById('campo-busca');
+
+  lupa.addEventListener('click', () => {
+    if (campo.style.width === '150px') {
+      campo.style.width = '0';
+      campo.style.opacity = '0';
+    } else {
+      campo.style.width = '150px';
+      campo.style.opacity = '1';
+      campo.focus();
+    }
+  });
+</script>
+</body>
+</html>
+  

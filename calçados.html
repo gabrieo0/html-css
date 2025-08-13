@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calçados</title>
+  <link rel="shortcut icon" href="Tela Inicial Casual North html atualizado/Tela Inicial Casual North html/imagens/Casual North.png">
+  <link rel="stylesheet" href="calçados_estilo.css">
+</head>
+<body>
+
+  <header class="retangulo_opcoes">
+    <a href="index.html">
+      <img src="logo.png" class="logo_cn" alt="Logo da Casual North">
+    </a>  
+    
+    <nav class="menu">
+      <p class="menu-item"><a href="essenciais.html">ESSENCIAIS</a></p>
+      <p class="menu-item"><a href="roupas_atualizado.html">ROUPAS</a></p>
+      <p class="menu-item"><a href="calçados.html">CALÇADOS</a></p>
+      <p class="menu-item"><a href="acessorios.html">ACESSÓRIOS</a></p>
+    </nav>
+
+    <div class="lupa-container">
+      <img src="lupa.png" class="lupa" alt="Ícone de busca" id="icone-lupa">
+      <input type="text" id="campo-busca" placeholder="Pesquisar...">
+    </div>
+
+    <div class="sacola_compras">
+      <a href="carrinho.html">
+      <img src="shop.png" class="shop" alt="Ícone de compras">
+      </a>
+    </div>
+  </header>
+
+
+  <p class="roupas_titulo">CALÇADOS</p>
+
+  <br>
+
+    <p class="bem_vindos">Bem-vindos à coleção de calçados da Casual North. Aqui, você encontrará sapatos e sandálias que se adequam
+        ao seu estilo de vida, trazendo conforto, sofisticação e qualidade a cada passo. </p>
+
+    <hr class="linha_divisoria">
+
+    <p class="veja_mais">Confira!</p>
+
+    
+
+    <div class="produtos">
+        <div class="produto">
+            <img src="Sapatênis CN.jpg" alt="Sapatênis">
+            <p>SAPATÊNIS CASUAL NORTH<br><strong>R$279,90</strong></p>
+        </div>
+        <div class="produto">
+            <img src="Sapatos couro CN atualizado.jpg" alt="Sapato de couro">
+            <p>SAPATO COURO<br><strong>R$310,90</strong></p>
+        </div>
+        <div class="produto_clique">
+          <a href="calçados_opçoes.html">
+            <img src="Sandália Slide CN.jpg" alt="Sandália slide">
+          </a>  
+            <p>SANDÁLIA SLIDE COM FIVELA<br><strong>R$89,99</strong></p>
+        </div>
+    </div>
+</div>
+
+<script>
+  const lupa = document.getElementById('icone-lupa');
+  const campo = document.getElementById('campo-busca');
+
+  lupa.addEventListener('click', () => {
+    if (campo.style.width === '150px') {
+      campo.style.width = '0';
+      campo.style.opacity = '0';
+    } else {
+      campo.style.width = '150px';
+      campo.style.opacity = '1';
+      campo.focus();
+    }
+  });
+</script>
+</body>
+</html>
